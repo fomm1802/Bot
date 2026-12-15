@@ -39,5 +39,20 @@
   "happy_hour_multiplier": 1.0,
   "xp_decay_days": 14,
   "inactive_role_id": null,
-  "auto_url_summary": false
+  "auto_url_summary": false,
+  "channel_flood_enabled": true,
+  "channel_flood_msg_limit": 12,
+  "channel_flood_window_secs": 10,
+  "channel_flood_slowmode_secs": 10,
+  "channel_flood_relax_secs": 60,
+  "channel_max_lines": 18,
+  "channel_max_chars": 1800,
+  "max_guild_channels": 450,
+  "max_category_channels": 45,
+  "max_temp_voice_channels": 20,
+  "ai_chat_enabled": true,
+  "ai_chat_channel_id": null,
+  "ai_chat_mention_enabled": true,
+  "ai_chat_system_prompt": "ผู้หญิงคุยเป็นกันเองสุดๆ แซวได้บ่นได้ด่าได้ และ โกรธเป็น",
+  "ai_chat_cooldown_secs": 4
 }
