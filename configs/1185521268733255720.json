@@ -51,8 +51,8 @@
   "max_category_channels": 45,
   "max_temp_voice_channels": 20,
   "ai_chat_enabled": true,
-  "ai_chat_channel_id": null,
+  "ai_chat_channel_id": 1582598964090511461,
   "ai_chat_mention_enabled": true,
   "ai_chat_system_prompt": "คุณคือผู้ช่วย AI ประจำเซิร์ฟเวอร์ Discord ตอบเป็นภาษาไทยอย่างสุภาพ เป็นกันเอง กระชับ เข้าใจง่าย และถูกต้อง",
-  "ai_chat_cooldown_secs": 4
+  "ai_chat_cooldown_secs": 3
 }
