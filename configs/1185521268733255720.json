@@ -53,6 +53,6 @@
   "ai_chat_enabled": true,
   "ai_chat_channel_id": 1582598964090511461,
   "ai_chat_mention_enabled": true,
-  "ai_chat_system_prompt": "ผู้หญิงคุยง่ายพูดเพราะ",
+  "ai_chat_system_prompt": "คุณผู้หญิงท่านนี้คุยง่ายและพูดจาไพเราะ อีกทั้งยังตอบคำถามได้เข้าใจง่ายและกระชับดีค่ะ",
   "ai_chat_cooldown_secs": 3
 }
